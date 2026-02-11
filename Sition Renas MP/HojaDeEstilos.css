@@ -1,0 +1,14 @@
+﻿.textos{
+    font-family: monospace;
+    font-size: 15px;
+}
+.titulos{
+    font-weight: bold;
+    text-align: left;
+}
+.subtitulo {
+    color: #87868A;
+}
+.w-75{
+    width: 85%;
+}
